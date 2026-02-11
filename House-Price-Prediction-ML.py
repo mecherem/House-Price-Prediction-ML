@@ -57,4 +57,9 @@ print(f"Model R2 Score / Başarı Skoru: {score:.2f}")
 plt.figure(figsize=(10, 6))
 
 # Plotting actual vs predicted values / Gerçek ve tahmin edilen değerleri çizdiriyoruz
-sns.regplot(x=y_test, y=predictions, scatter_kws={'color':'blue'}, line_
+sns.regplot(x=y_test, y=predictions, scatter_kws={'color':'blue'}, line_kws={'color':'red'})
+
+plt.xlabel("Actual Price / Gerçek Fiyat ($)")
+plt.ylabel("Predicted Price / Tahmin Edilen Fiyat ($)")
+plt.title("House Price Prediction Analysis / Ev Fiyat Tahmin Analizi")
+plt.show()
